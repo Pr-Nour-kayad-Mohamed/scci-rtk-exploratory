@@ -1,0 +1,56 @@
+{
+  "unit": "nats",
+  "source": "REMPLACER : origine des mesures",
+  "method": "REMPLACER : méthode indépendante du bulk",
+  "samples": [
+    {
+      "id": "REMPLACER",
+      "S_surf": 0.0,
+      "positions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "g_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "g_newton": 1.0
+    }
+  ]
+}

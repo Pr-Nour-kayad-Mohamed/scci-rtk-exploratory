@@ -1,0 +1,23 @@
+{
+  "title": "SCCI-RTK exploratoire : validation de la machinerie RT et test de covariance",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "publication_date": "2026-12-17",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Nour Kayad, Mohamed",
+      "affiliation": "MENFOP, République de Djibouti",
+      "orcid": "0009-0002-1443-7599"
+    }
+  ],
+  "description": "<p>Note de travail exploratoire (Draft / Scope-limited), hors noyau figé SCCI-CORE. Tests T1-T2 : machinerie Ryu-Takayanagi validée sur AdS3/CFT2. Test T3 : la formule RTK telle que codée (division par sqrt|det g|) n'est pas invariante par reparamétrisation linéaire (rapport = |det J|) et est donc réfutée sur ce critère. T4 (confrontation à un S_surf externe indépendant) en attente de données. Aucune validation empirique n'est revendiquée.</p>",
+  "keywords": [
+    "Ryu-Takayanagi",
+    "holographic entanglement entropy",
+    "SCCI",
+    "reproducibility"
+  ],
+  "language": "fra"
+}

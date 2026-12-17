@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce logiciel, merci de le citer comme ci-dessous."
+title: "SCCI-RTK exploratoire : validation de la machinerie RT et test de covariance"
+version: "0.1.0"
+date-released: "2026-12-17"
+license: MIT
+type: software
+authors:
+  - family-names: "Nour Kayad"
+    given-names: "Mohamed"
+    orcid: "https://orcid.org/0009-0002-1443-7599"
+    affiliation: "MENFOP, République de Djibouti"
+abstract: "Note de travail exploratoire (Draft / Scope-limited). Validation numérique de la machinerie Ryu-Takayanagi sur AdS3/CFT2 (T1, T2) et test de covariance (T3) réfutant la formule RTK telle que codée. Aucune validation empirique (T4 en attente)."
+keywords:
+  - Ryu-Takayanagi
+  - holographic entanglement entropy
+  - SCCI

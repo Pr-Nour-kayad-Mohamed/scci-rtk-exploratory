@@ -47,3 +47,5 @@ run_suite_with_t4("data/s_surf_dataset.json", crit, "results/rtk_t4_report.json"
 ## Citation
 
 Voir `CITATION.cff`. Licence du code : MIT.
+
+SHA-256 de l'archive `scci-rtk-exploratory-v0.1.0.zip` : `08ecf781e9ca5d909b16a0a61f742a1b6ec1bc5a244faef5c2de8de72e18d5c5`.
